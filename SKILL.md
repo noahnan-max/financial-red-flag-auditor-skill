@@ -1,11 +1,20 @@
 ---
 name: annual-report-red-flag-auditor
-description: Use when analyzing a listed company's annual report for financial-report red flags, financial quality scoring, fraud/earnings-management risk, asset quality, profit quality, cash-flow quality, parent/consolidated report differences, related-party risks, or when producing a standardized 财报排雷 report.
+description: "把上市公司年报转成可追溯的财务质量评分、账户级红旗地图和核查计划。Use for annual-report red flags, earnings-management or fraud-risk signals, asset/profit/cash-flow quality, parent-versus-consolidated differences, related-party risk, accounting comparability, and standardized 财报排雷 reports; do not replace evidence with accusations."
 ---
 
 # Annual Report Red Flag Auditor
 
 This skill turns annual reports into a financial-quality scorecard and red-flag diagnosis. It is not an equity valuation skill. Use valuation only as optional context after report credibility and financial quality are established.
+
+## 中文介绍
+
+这个 Skill 先判断“报表能不能信”，再讨论增长、估值和投资叙事。它把年报、附注、审计意见与非财务经营信息放进同一条证据链，帮助使用者发现值得继续核查的异常，而不是凭单一指标下结论。
+
+- **适合谁**：基本面研究员、审计与风控人员、投委会成员，以及希望系统读懂上市公司财报的学习者。
+- **解决什么**：识别利润与现金背离、异常资产堆积、收入确认与资本化风险、减值压力、母子公司差异、关联交易和治理信号。
+- **标准产出**：100 分财务质量评分、硬门禁、账户级问题卡、证据矩阵、核查清单，以及可打印的长篇 HTML 排雷报告。
+- **核心价值**：严格区分事实、计算、解释和待核问题；没有监管或司法证据时，只描述风险信号，不把怀疑写成舞弊定论。
 
 Default delivery mode: one-shot execution to a final polished HTML report. When the user asks to run this workflow on a company, continue through data collection, validation, analysis, report writing, HTML export, visual browser inspection, and final quality checks. Stop only for true blockers such as inaccessible filings, required login/credential gates, unresolved core-data conflicts that would make the conclusion unsafe, or explicit external-publication/legal approval needs. Keep Markdown as the editable source, and generate PDF only when the user asks for a print/archive version or when an existing downstream workflow requires it.
 
